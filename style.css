@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;   
+    font-size: 50px;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    text-align: center;
+    line-height: 100px;
+      font-weight: bold;
+    color: white;
+    cursor: pointer;
+   
+ 
+    
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.center{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    
+}
+.in{
+    height: 35px;
+    margin-right: 5px;
+    font-size: larger;
+}
+
+
+
+
+.btn{
+    background-color: aqua;
+    font-weight: 700;
+    font-size: large;
+    height: 6vh;
+    width: 12vh;
+    cursor: pointer;
+
+}
+
+
